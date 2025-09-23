@@ -1,0 +1,17 @@
+venv/
+krx/
+
+__pycache__/
+*.pyc
+*.pyo
+
+# 데이터 파일
+
+*.csv
+*.parquet
+*.xlsx
+data/
+open/
+
+# Jupyter 체크포인트
+.ipynb_checkpoints/
